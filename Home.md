@@ -19,6 +19,8 @@ Elle est accessible ici: https://accounting.neutrinet.be/admin.
 
 Elle affiche ces mêmes transactions, mais de manière non-anonymisées. Elle permet également de filtrer les transactions par année, mais aussi par "type" de transaction (cotisation VPN, commande de brique, ...).
 
+XXX (capture d'écran de l'interface d'admin)
+
 Elle permet:
 - d'importer des transactions à partir du fichier CSV fourni par ING
 - manuellement ajouter/modifier/effacer une transaction
@@ -28,4 +30,23 @@ Elle permet:
 Il faut d'abord se rendre sur le Home Bank ING et exporter les transactions passées.
 
 XXX (capture de l'interface d'ING pour télécharger le CSV)
+
+Cliquez ensuite sur le menu "Imports". Là, sélectionnez le fichier CSV et cliquez sur le bouton "Upload".
+
+XXX (capture de l'écran d'upload).
+
+L'outil détecte le type de la plupart des transactions, mais il arrive que certaines transactions ne soient pas identifiables par l'outil.
+
+Pour n'afficher que les transactions "inconnues", cliquer sur "Tous les mouvements > Inconnu".
+
+XXX (capture filtrer inconnu)
+
+### Modifier une transaction
+
+Pour manuellement assigner un "type" à une transaction, il faut l'éditer en cliquant sur le lien qui est sur la date de chaque transaction.
+
+XXX (capture du lien d'édition).
+
+Il est alors possible de choisir un autre "type" pour la transaction. Si vous souhaitez choisir un type qui n'est pas présent dans la liste, choisir "Type > Custom Label" et utiliser le champs "Custom Label" juste en dessous.
+
 
