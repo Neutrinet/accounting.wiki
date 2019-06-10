@@ -7,11 +7,11 @@ Elle est accessible ici: https://accounting.neutrinet.be.
 Elle permet à tout le monde de voir toutes les transactions bancaires (anonymisées) du compte de Neutrinet.
 Il est possible de filtrer les transactions par année.
 
-XXX (capture d'écran de l'interface publique)
+![01-interface-publique](https://user-images.githubusercontent.com/3520/59200458-8d189880-8b98-11e9-8754-59ee5bbd2fac.png)
 
-Lors de l'impression de la partie public (via la commande Fichier > Imprimer) du navigateur, le menu sera masqué et l'adresse du siège social de Neutrinet sera affiché en en-tête.
+Lors de l'impression de la partie public (via la commande Fichier > Imprimer) du navigateur, le menu sera masqué et l'adresse du siège social de Neutrinet sera affiché en en-tête. (un PDF généré à partir de ça devrait suffire pour déposer les comptes)
 
-XXX (capture d'écran de la version imprimée)
+![02-interface-publique-impression](https://user-images.githubusercontent.com/3520/59200518-ba654680-8b98-11e9-8c38-fb1609411013.png)
 
 ## Interface privée
 
@@ -19,7 +19,7 @@ Elle est accessible ici: https://accounting.neutrinet.be/admin.
 
 Elle affiche ces mêmes transactions, mais de manière non-anonymisées. Elle permet également de filtrer les transactions par année, mais aussi par "type" de transaction (cotisation VPN, commande de brique, ...).
 
-XXX (capture d'écran de l'interface d'admin)
+![03-interface-admin](https://user-images.githubusercontent.com/3520/59200567-d2d56100-8b98-11e9-85ba-5e034110534e.png)
 
 Elle permet:
 - d'importer des transactions à partir du fichier CSV fourni par ING
@@ -31,9 +31,15 @@ Il faut d'abord se rendre sur le Home Bank ING et exporter les transactions pass
 
 XXX (capture de l'interface d'ING pour télécharger le CSV)
 
-Cliquez ensuite sur le menu "Imports". Là, sélectionnez le fichier CSV et cliquez sur le bouton "Upload".
+Cliquez ensuite sur le menu "Imports".
 
-XXX (capture de l'écran d'upload).
+![04-imports-menu](https://user-images.githubusercontent.com/3520/59200623-f3052000-8b98-11e9-8853-a1a5489a5d6e.png)
+
+Là, sélectionnez le fichier CSV et cliquez sur le bouton "Upload".
+
+![05-import-form](https://user-images.githubusercontent.com/3520/59200653-01ebd280-8b99-11e9-96dd-5766f20220be.png)
+
+![06-imported](https://user-images.githubusercontent.com/3520/59200690-14fea280-8b99-11e9-97fe-c6c8ba7dfe94.png)
 
 L'outil détecte les transactions déjà présentes, et ne les uploade pas 2 fois.
 Si le CSV que vous importez contient des transactions qui ont déjà été créées lors d'un précédent import, l'outil ne les importera pas.
@@ -42,7 +48,7 @@ L'outil détecte le type de la plupart des transactions, mais il arrive que cert
 
 Pour n'afficher que les transactions "inconnues", cliquer sur "Tous les mouvements > Inconnu".
 
-XXX (capture filtrer inconnu)
+![07-filter-unknown-transactions](https://user-images.githubusercontent.com/3520/59200732-2778dc00-8b99-11e9-9d39-87fd54cf0fe5.png)
 
 ### Modifier une transaction
 
