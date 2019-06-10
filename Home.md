@@ -35,6 +35,9 @@ Cliquez ensuite sur le menu "Imports". Là, sélectionnez le fichier CSV et cliq
 
 XXX (capture de l'écran d'upload).
 
+L'outil détecte les transactions déjà présentes, et ne les uploade pas 2 fois.
+Si le CSV que vous importez contient des transactions qui ont déjà été créées lors d'un précédent import, l'outil ne les importera pas.
+
 L'outil détecte le type de la plupart des transactions, mais il arrive que certaines transactions ne soient pas identifiables par l'outil.
 
 Pour n'afficher que les transactions "inconnues", cliquer sur "Tous les mouvements > Inconnu".
