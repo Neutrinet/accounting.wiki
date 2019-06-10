@@ -49,4 +49,17 @@ XXX (capture du lien d'édition).
 
 Il est alors possible de choisir un autre "type" pour la transaction. Si vous souhaitez choisir un type qui n'est pas présent dans la liste, choisir "Type > Custom Label" et utiliser le champs "Custom Label" juste en dessous.
 
+### Manuellement ajouter une transaction
+
+Il peut être utile de manuellement ajouter une transaction qui ne serait pas présente sur le compte (par exemple pour corriger une différence entre les transactions et l'argent qui est réellement présent sur le compte).
+
+Pour cela, il faut cliquer sur le bouton "New":
+
+XXX (capture de lien new)
+
+Une fois sur le formulaire, remplir les champs et cliquer sur le bouton "Create".
+
+**Remarque**: il ne peut pas y avoir 2 transactions avec le même numéro de transaction le même jour.
+
+XXX (capture formulaire new)
 
