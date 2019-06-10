@@ -54,9 +54,11 @@ Pour n'afficher que les transactions "inconnues", cliquer sur "Tous les mouvemen
 
 Pour manuellement assigner un "type" à une transaction, il faut l'éditer en cliquant sur le lien qui est sur la date de chaque transaction.
 
-XXX (capture du lien d'édition).
+![08-modify-transaction-link](https://user-images.githubusercontent.com/3520/59200909-8fc7bd80-8b99-11e9-86dd-2ff4608c1e79.png)
 
 Il est alors possible de choisir un autre "type" pour la transaction. Si vous souhaitez choisir un type qui n'est pas présent dans la liste, choisir "Type > Custom Label" et utiliser le champs "Custom Label" juste en dessous.
+
+![09-modify-transaction-form](https://user-images.githubusercontent.com/3520/59200952-a3732400-8b99-11e9-92d8-929f013f43f4.png)
 
 ### Manuellement ajouter une transaction
 
@@ -64,11 +66,11 @@ Il peut être utile de manuellement ajouter une transaction qui ne serait pas pr
 
 Pour cela, il faut cliquer sur le bouton "New":
 
-XXX (capture de lien new)
+![10-new-transaction-link](https://user-images.githubusercontent.com/3520/59200979-b2f26d00-8b99-11e9-93c9-f094acc07d7f.png)
 
 Une fois sur le formulaire, remplir les champs et cliquer sur le bouton "Create".
 
 **Remarque**: il ne peut pas y avoir 2 transactions avec le même numéro de transaction le même jour.
 
-XXX (capture formulaire new)
+![11-new-transaction-form](https://user-images.githubusercontent.com/3520/59201011-c56ca680-8b99-11e9-9602-6b40309987ee.png)
 
